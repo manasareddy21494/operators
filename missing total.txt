@@ -1,0 +1,8 @@
+#include <stdio.h>
+int main() {
+    int notebook=45;
+    int pen=15;
+     int total=notebook+pen;
+    printf("total amount:%d",total);
+    return 0;
+}

@@ -1,0 +1,8 @@
+include <stdio.h>
+int main() {
+    int savingsaccount_cost=2500;
+    int wallet_cost=1500;
+    int total=savingsaccount_cost+wallet_cost;
+    printf("available money:%d",total);
+    return 0;
+}
